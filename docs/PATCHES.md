@@ -6,10 +6,10 @@ How the fork's `main` differs from upstream.
 
 | No. | Status | Change | Reason | Sent upstream |
 | --- | --- | --- | --- | --- |
-| 1 | In review | Ignore rules, `AGENTS.md`, `CLAUDE.md`, CI on `main` | Fork maintenance | No, fork only |
-| 2 | In review | Update all crates | Security and maintenance updates | Not yet |
-| 3 | In review | Update GitHub Actions; replace two archived release actions | Unmaintained actions | Not yet |
-| 4 | In review | Use `offset_of!` in the binding layout tests | `cargo test` did not compile with current Rust | Not yet |
+| 1 | Merged in [`0465a73`](https://github.com/Cellularhacker/wsl-hello-sudo/commit/0465a731961ceb0160fe3fb3fa80596762b324f1) | Ignore rules, `AGENTS.md`, `CLAUDE.md`, CI on `main`, read-only default workflow token | Fork maintenance | No, fork only |
+| 2 | Merged in [`022315c`](https://github.com/Cellularhacker/wsl-hello-sudo/commit/022315c68217cc1b47f1659ffa06614e6b710c96) | Update all crates | Security and maintenance updates | Not yet |
+| 3 | Merged in [`022315c`](https://github.com/Cellularhacker/wsl-hello-sudo/commit/022315c68217cc1b47f1659ffa06614e6b710c96) | Update GitHub Actions; replace two archived release actions | Unmaintained actions | Not yet |
+| 4 | Merged in [`022315c`](https://github.com/Cellularhacker/wsl-hello-sudo/commit/022315c68217cc1b47f1659ffa06614e6b710c96) | Use `offset_of!` in the binding layout tests | `cargo test` did not compile with current Rust | Not yet |
 
 ## Notes on the crate update
 
