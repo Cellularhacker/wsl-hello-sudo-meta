@@ -1,0 +1,33 @@
+# --- Backup / temp files ---
+*.bak
+*.tmp
+*.swp
+*.swo
+*~
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+
+# --- IDE / editor ---
+.vscode/
+.idea/
+*.iml
+
+# --- Local agent state (shared instructions live in AGENTS.md) ---
+.claude/
+.codex/
+CLAUDE.local.md
+AGENTS.override.md
+claude-memory/
+
+# --- Local references ---
+references/
+
+# --- Sensitive / credential material ---
+*.key
+*.pem
+*.p12
+.env
+.env.*
+!.env.example
