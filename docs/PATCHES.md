@@ -10,6 +10,7 @@ How the fork's `main` differs from upstream.
 | 2 | Merged in [`022315c`](https://github.com/Cellularhacker/wsl-hello-sudo/commit/022315c68217cc1b47f1659ffa06614e6b710c96) | Update all crates | Security and maintenance updates | Not yet |
 | 3 | Merged in [`022315c`](https://github.com/Cellularhacker/wsl-hello-sudo/commit/022315c68217cc1b47f1659ffa06614e6b710c96) | Update GitHub Actions; replace two archived release actions | Unmaintained actions | Not yet |
 | 4 | Merged in [`022315c`](https://github.com/Cellularhacker/wsl-hello-sudo/commit/022315c68217cc1b47f1659ffa06614e6b710c96) | Use `offset_of!` in the binding layout tests | `cargo test` did not compile with current Rust | Not yet |
+| 5 | Merged in [`67e1530`](https://github.com/Cellularhacker/wsl-hello-sudo/commit/67e15307d1a95ef9d771bfc8c37b14cd5afe5dbc) | Clean up on every error path, use the C calling convention, avoid panics, run unit tests in CI | A temporary file stayed in `/tmp` after some errors; a panic could stop the password fallback | Not yet |
 
 ## Notes on the crate update
 
@@ -25,4 +26,4 @@ How the fork's `main` differs from upstream.
 1. The build now needs Rust 1.89 or later, because of `uuid`.
 2. In current `toml`, parsing into `Value` reads a single value. The configuration file is therefore parsed as a `Table`, with a unit test.
 3. `windows` renamed the blocking call on asynchronous operations from `get` to `join`, and `FindWindowW` now returns a `Result`.
-4. The old and new PAM modules were run through `pam_authenticate` with a stand-in for the Windows program. Both returned the same results for a valid signature, a wrong signature, a cancelled prompt, a malformed configuration and a missing key. Real Windows Hello has not been tested yet (T4).
+4. The old and new PAM modules were run through `pam_authenticate` with a stand-in for the Windows program. Both returned the same results for a valid signature, a wrong signature, a cancelled prompt, a malformed configuration and a missing key. A build with these updates also passed registration, approval and cancellation with real Windows Hello through `su` (T4).
